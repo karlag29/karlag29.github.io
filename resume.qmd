@@ -1,91 +1,43 @@
 ---
-layout: cv
-title: Isaac Newtons's CV
+title: "Karla Gutierrez"
+subtitle: "Data Science Student · Brigham Young University–Idaho"
+toc: false
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-<!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
+<a href="https://github.com/karlag29">GitHub: karlag29</a>
+| <a href="https://karlag29.github.io">Portfolio: karlag29.github.io</a>
 </div>
-
 
 ## Currently
 
-Standing on the shoulders of giants
+Studying data science at Brigham Young University–Idaho.
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+Data cleaning and wrangling, exploratory data analysis, data visualization and machine learning with Python.
 
+### Interests
 
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+Turning messy real-world data into clear reports and visuals that help people make decisions.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`Current`
+__Brigham Young University–Idaho__
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+- Coursework: DS 250 – Data Science Programming
 
-- Sizar
+## Technical Skills
 
-`1667 - death`
-__Trinity College, Cambridge__
+- **Languages:** Python
+- **Data wrangling:** Polars, pandas, NumPy, regular expressions
+- **Visualization:** Lets-Plot, matplotlib
+- **Machine learning:** scikit-learn (pipelines, one-hot encoding, random forests, cross-validation, classification metrics)
+- **Tools:** Quarto, Git, GitHub, VS Code
 
-- Fellow
+## Experience
 
+_Coming soon._
 
-
-## Awards
-
-`2012`
-President, *Royal Society*, London, UK
-
-Associate, *French Academy of Science*, Paris, France
-
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+<!-- Last updated: December 2026 -->

@@ -1,10 +1,17 @@
 ---
-title: "about me"
-subtitle: "my data science portfolio"
-# use quarto markdown to 
+title: "About me"
+subtitle: "Karla Gutierrez · Data Science Portfolio"
 ---
 
-# Title 1 Header
-## Title 2 Header
+Hi, I'm **Karla Gutierrez**, a data science student at **Brigham Young University–Idaho**.
 
-[MarkDown Basics](https://quarto.org/docs/authoring/markdown-basics.html#links-images)
+This site is my data science portfolio. It collects projects where I clean, explore and model real data, and tell the story behind the numbers.
+
+## What I work with
+
+- **Python**: Polars, pandas, NumPy
+- **Visualization**: Lets-Plot, matplotlib
+- **Machine learning**: scikit-learn (pipelines, random forests, cross-validation)
+- **Reporting & tools**: Quarto, Git and GitHub
+
+Take a look at [my resume](resume.qmd), or browse the project sections in the menu above.
